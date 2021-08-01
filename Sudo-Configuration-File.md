@@ -1,3 +1,4 @@
+(Periods inserted to keep text file in matching format throughout)
 .#
 
 .# This file MUST be edited with the 'visudo' command as root.
