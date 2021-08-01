@@ -17,7 +17,7 @@ User_Alias      MAILADMIN = joe, linda
 User_Alias      SMAILADMIN = linda
 User_Alias      WEBADMIN = joe
 User_Alias      POWERUSER = tracy
-# Cmnd alias specification
+.# Cmnd alias specification
 Cmnd_Alias      MANAGEMAIL = /etc/init.d/postfix restart
 Cmnd_Alias      SMANAGEMAIL = /etc/init.d/postfix start, /etc/init.d/postfix stop, /etc/init.d/postfix restart
 Cmnd_Alias      MANAGEWEB = /bin/systemctl start apache2, /bin/systemctl stop apache2, /bin/systemctl restart apache2
