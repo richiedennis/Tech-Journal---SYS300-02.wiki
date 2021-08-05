@@ -2,6 +2,7 @@
 * Look under Account Policies and Local Policies
 * Here you can harden the windows system using whatever settings you like!
 
+
 * Browse to Windows Security
 * Click on Virus & Threat Protection
 * Click on Manage Settings
